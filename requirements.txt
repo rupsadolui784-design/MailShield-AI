@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+scikit-learn
+plotly
+requests
+streamlit-lottie
+nltk
